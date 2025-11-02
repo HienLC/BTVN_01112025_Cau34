@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTVN_01112025_Cau34</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="users">
+        <h2>Danh sách người dùng</h2>
+
+        <div class="search-area">
+            <input type="text" id="search-input" placeholder="Nhập từ khóa tìm kiếm (tên, email)">
+            <button id="search-btn">Tìm</button>
+        </div>
+
+        <button id="load-btn">Tải dữ liệu</button>
+        <ul id="user-list">
+        </ul>
+        <p id="error"></p>
+    </section>
+
+    <section id="user-detail" class="hidden">
+        <h2>Chi tiết người dùng</h2>
+        <div id="detail-content">
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
